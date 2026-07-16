@@ -1,0 +1,14 @@
+# Data files (Kaggle CSVs are too large for GitHub)
+*.csv
+*.zip
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+.env
+venv/
