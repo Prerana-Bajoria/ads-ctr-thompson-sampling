@@ -138,11 +138,3 @@ ads-ctr-thompson-sampling/
 ├── requirements.txt
 └── README.md
 ```
-
----
-
-## Author
-
-**Prerana Bajoria**  
-Associate Application Engineer II | 
-[GitHub](https://github.com/Prerana-Bajoria) | [LinkedIn](https://linkedin.com/in/prerana-bajoria)
